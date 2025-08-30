@@ -11,5 +11,17 @@
   "license": "MIT",
   "dependencies": {
     "express": "^4.19.2"
-  }
+  },
+  "directories": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dastagiri9990/nodejs-cicd-case-study.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/dastagiri9990/nodejs-cicd-case-study/issues"
+  },
+  "homepage": "https://github.com/dastagiri9990/nodejs-cicd-case-study#readme"
 }
