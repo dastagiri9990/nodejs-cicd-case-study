@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-cicd-case-study",
+  "version": "1.0.0",
+  "description": "Sample Express app to demonstrate CI/CD with GitHub Actions, SonarQube, Docker, and Kubernetes (Minikube on EC2 via Terraform).",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/health.test.js"
+  },
+  "author": "Case Study",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
